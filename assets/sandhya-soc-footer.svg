@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="socFooterTitleV2 socFooterDescV2">
+  <title id="socFooterTitleV2">Security operations footer</title>
+  <desc id="socFooterDescV2">Minimal burgundy telemetry line with SOC investigation, incident response and cloud security labels.</desc>
+  <defs>
+    <linearGradient id="socFooterBgV2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B0508"/><stop offset="0.5" stop-color="#190B12"/><stop offset="1" stop-color="#0B0508"/></linearGradient>
+    <linearGradient id="socFooterLineV2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#451126"/><stop offset="0.5" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D"/></linearGradient>
+    <filter id="socFooterGlowV2" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="3" result="socFooterBlurV2"/><feMerge><feMergeNode in="socFooterBlurV2"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="92" rx="12" fill="url(#socFooterBgV2)"/>
+  <path d="M24 45H1176" stroke="#451126" stroke-width="1"/>
+  <path d="M24 45H1176" stroke="url(#socFooterLineV2)" stroke-width="1.5" filter="url(#socFooterGlowV2)"/>
+  <path d="M24 45H166L178 45L188 35L200 56L212 29L225 45H1176" fill="none" stroke="#E5B5C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="22 1400" opacity="0.85" filter="url(#socFooterGlowV2)"><animate attributeName="stroke-dashoffset" from="0" to="-1422" dur="10s" repeatCount="indefinite"/></path>
+  <g fill="#E5B5C7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="2">
+    <text x="28" y="24">SOC / INCIDENT RESPONSE / CLOUD SECURITY</text>
+    <text x="28" y="73">MONITOR</text><text x="115" y="73" fill="#C77B9B">/</text><text x="132" y="73">INVESTIGATE</text><text x="247" y="73" fill="#C77B9B">/</text><text x="264" y="73">VALIDATE</text>
+  </g>
+  <g fill="#C77B9B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" text-anchor="end"><text x="1172" y="24">SG / SEC OPS</text><text x="1172" y="73" opacity="0.7">EVIDENCE FIRST</text></g>
+</svg>

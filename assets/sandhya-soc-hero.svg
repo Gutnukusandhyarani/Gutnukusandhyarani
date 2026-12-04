@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="socHeroTitle socHeroDesc">
+  <title id="socHeroTitle">Sandhya Rani Guntuku — SOC Analyst</title>
+  <desc id="socHeroDesc">Obsidian and burgundy security operations banner with a tactical coordinate grid, orbital scan motif, animated telemetry pulse and SOC Analyst, Incident Response and Cloud Security positioning.</desc>
+  <defs>
+    <linearGradient id="socHeroBgV2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0508"/><stop offset="0.56" stop-color="#10070C"/><stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <linearGradient id="socHeroWashV2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#451126" stop-opacity="0.04"/><stop offset="0.52" stop-color="#701A3D" stop-opacity="0.40"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0.06"/>
+      <animate attributeName="x1" values="0;0.18;0" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.82;1" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="socHeroUnderlineV2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D"/><stop offset="0.55" stop-color="#C77B9B"/><stop offset="1" stop-color="#451126"/>
+    </linearGradient>
+    <radialGradient id="socHeroCoreV2">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0.26"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="socHeroGridV2" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#E5B5C7" stroke-opacity="0.07" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.1" fill="#C77B9B" fill-opacity="0.26"/>
+    </pattern>
+    <filter id="socHeroGlowV2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="socHeroBlurV2"/><feMerge><feMergeNode in="socHeroBlurV2"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <mask id="socHeroFadeV2">
+      <linearGradient id="socHeroMaskGradientV2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="white"/><stop offset="0.78" stop-color="white"/><stop offset="1" stop-color="black"/></linearGradient>
+      <rect width="1200" height="370" fill="url(#socHeroMaskGradientV2)"/>
+    </mask>
+  </defs>
+
+  <rect width="1200" height="370" rx="18" fill="url(#socHeroBgV2)"/>
+  <rect width="1200" height="370" rx="18" fill="url(#socHeroGridV2)"/>
+  <rect width="1200" height="370" rx="18" fill="url(#socHeroWashV2)"/>
+  <ellipse cx="1000" cy="170" rx="270" ry="230" fill="url(#socHeroCoreV2)"/>
+
+  <g fill="none" stroke="#C77B9B" stroke-opacity="0.24">
+    <circle cx="1000" cy="174" r="128" stroke-width="1" stroke-dasharray="2 8"/>
+    <circle cx="1000" cy="174" r="94" stroke-width="1" stroke-dasharray="34 9 4 9"/>
+    <circle cx="1000" cy="174" r="62" stroke-width="1"/>
+    <path d="M1000 28V320M854 174H1146M897 71L1103 277M1103 71L897 277" stroke-opacity="0.14"/>
+    <path d="M1000 46A128 128 0 0 1 1128 174" stroke="#E5B5C7" stroke-width="2" stroke-linecap="round" stroke-dasharray="72 734" filter="url(#socHeroGlowV2)">
+      <animateTransform attributeName="transform" type="rotate" from="0 1000 174" to="360 1000 174" dur="28s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#C77B9B"><circle cx="1000" cy="46" r="3"/><circle cx="1128" cy="174" r="3"/><circle cx="1000" cy="302" r="3"/></g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="2" fill="#C77B9B" fill-opacity="0.8">
+    <text x="64" y="54">SECURITY OPERATIONS / FIELD PROFILE</text>
+    <text x="64" y="328">SIEM INVESTIGATION // ENDPOINT SECURITY // CLOUD RESPONSE</text>
+    <text x="1137" y="54" text-anchor="end">SG / SEC OPS</text>
+  </g>
+
+  <g mask="url(#socHeroFadeV2)">
+    <text x="62" y="155" fill="#F8F0F3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6">Sandhya Rani Guntuku</text>
+    <text x="66" y="201" fill="#E5B5C7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.6">SOC Analyst  •  Incident Response  •  Cloud Security</text>
+    <text x="66" y="239" fill="#C77B9B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="1.2">THREAT HUNTING / IOC ANALYSIS / MITRE ATT&amp;CK</text>
+  </g>
+
+  <rect x="66" y="260" width="590" height="2" rx="1" fill="#451126"/>
+  <rect x="66" y="260" width="590" height="2" rx="1" fill="url(#socHeroUnderlineV2)" filter="url(#socHeroGlowV2)"/>
+  <rect x="66" y="260" width="104" height="2" rx="1" fill="#E5B5C7" opacity="0.9"><animate attributeName="x" values="66;550;66" dur="8s" repeatCount="indefinite"/></rect>
+
+  <!-- Static fallback path remains visible when SMIL animation is unavailable. -->
+  <path d="M66 290H182L194 290L206 279L219 304L233 268L247 290H316L329 284L340 290H435L449 274L462 296L475 290H656" fill="none" stroke="#701A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.78"/>
+  <path d="M66 290H182L194 290L206 279L219 304L233 268L247 290H316L329 284L340 290H435L449 274L462 296L475 290H656" fill="none" stroke="#E5B5C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 640" filter="url(#socHeroGlowV2)"><animate attributeName="stroke-dashoffset" from="0" to="-658" dur="7s" repeatCount="indefinite"/></path>
+  <g fill="#E5B5C7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.2">
+    <text x="66" y="352" opacity="0.7">MONITOR</text><text x="148" y="352" opacity="0.7">/</text><text x="165" y="352" opacity="0.7">INVESTIGATE</text><text x="275" y="352" opacity="0.7">/</text><text x="292" y="352" opacity="0.7">VALIDATE</text>
+  </g>
+  <g fill="#C77B9B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" text-anchor="end">
+    <text x="1138" y="330">LTM / SOC ANALYST / 2025–2026</text>
+    <text x="1138" y="346" fill-opacity="0.55">EVIDENCE-LED OPERATIONS</text>
+  </g>
+</svg>
