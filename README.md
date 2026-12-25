@@ -18,7 +18,7 @@
   &nbsp;·&nbsp;
   <a href="https://sandhya-rani-portfolio.vercel.app/">Portfolio</a>
   &nbsp;·&nbsp;
-  <a href="https://sandhya-rani-portfolio.vercel.app/projects/">Project dashboards</a>
+  <a href="https://sandhya-rani-portfolio.vercel.app/#all-projects">Selected work</a>
 </p>
 
 ---
@@ -113,7 +113,7 @@ No third-party statistics cards or synthetic metrics are embedded. Explore the [
 - [GitHub — Gutnukusandhyarani](https://github.com/Gutnukusandhyarani)
 - [LinkedIn — Sandhya Rani Guntuku](https://www.linkedin.com/in/sandhya-rani-g-859b4a22b)
 - [Portfolio](https://sandhya-rani-portfolio.vercel.app/)
-- [Project dashboards](https://sandhya-rani-portfolio.vercel.app/projects/)
+- [Selected work](https://sandhya-rani-portfolio.vercel.app/#all-projects)
 
 ## 09 / Security operating principles
 
