@@ -1,6 +1,6 @@
 <!--
   Sandhya Rani Guntuku — cybersecurity profile.
-  Professional details are aligned to the latest resume data supplied on 31 Dec 2026.
+  Professional details are aligned to the latest resume data supplied by the owner.
   Keep client details, internal telemetry, credentials and private information out.
 -->
 
