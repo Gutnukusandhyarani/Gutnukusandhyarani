@@ -1,8 +1,7 @@
 <!--
   Sandhya Rani Guntuku — cybersecurity profile.
-  Experience, metrics, skills, training and education are aligned to
-  Guntuku_Sandhyarani_Master_Resume_Updated.pdf (25 Dec 2026).
-  Keep client details, internal telemetry, credentials and private data out.
+  Professional details are aligned to the latest resume data supplied on 31 Dec 2026.
+  Keep client details, internal telemetry, credentials and private information out.
 -->
 
 <p align="center">
@@ -31,30 +30,30 @@
 
 ## 01 / Professional profile
 
-Cybersecurity and SOC Analyst with nearly **2 years of SOC experience** in 24/7 monitoring, SIEM alert triage, log analysis, threat detection and escalation. Experienced in vulnerability remediation, risk reporting, audit evidence and technical support. Skilled in Microsoft Sentinel, Splunk, KQL, MITRE ATT&CK and ServiceNow.
+Early-career cybersecurity professional with nearly **two years in a SOC role** and prior enterprise technical support experience. Experience in alert monitoring and triage, security event investigation, incident escalation, vulnerability remediation tracking, risk reporting and audit evidence. Familiar with SIEM workflows, MITRE ATT&CK and security assessment fundamentals.
 
-**Availability:** 1 January 2027 · Open to relocation and remote opportunities · 24/7 rotational shifts.
+**Availability:** Rotational shifts.
 
 ## 02 / Professional experience
 
 ### LTIMINDTREE — SOC Analyst, Threat Detection & Reporting
-**January 2025 – 31 December 2026** · Last working day: 31 December 2026
+**Jan 2025 – Present**
 
-- Monitored and investigated security alerts in a 24/7 global environment; escalated **500+ high-severity cases** with structured evidence, timelines and containment recommendations.
-- Performed SIEM triage across network, identity and cloud logs using KQL, IOC analysis and MITRE ATT&CK to distinguish genuine threats from false positives within SLAs.
-- Supported incident response, remediation coordination and incident documentation; maintained SOPs, runbooks, ServiceNow tickets and shift handovers.
-- Supported log-source onboarding, timestamp and parser validation, and detection-rule and dashboard improvements with engineering teams.
-- Partnered with infrastructure, application and IT teams on vulnerability remediation tracking, fix validation, access reviews, security questionnaires and audit evidence.
-- Built Excel and Power BI reports to track incident trends, risk posture, remediation progress and overdue items for technical and leadership stakeholders.
+- Triaged an average of **20 security alerts per shift** across SIEM workflows, prioritising by severity, affected assets and potential business impact.
+- Investigated approximately **15 security incidents per month**, reviewing authentication activity, malware alerts and network anomalies using log correlation and contextual evidence.
+- Escalated approximately **5 incidents per month** with investigation notes, supporting evidence, timelines and response recommendations; followed established runbooks and procedures.
+- Maintained **95% SLA compliance** for assigned cases; documented ticket updates and supported shift handovers, IOC review and MITRE ATT&CK mapping.
+- Supported monitoring coverage by reviewing recurring alerts, log-source issues and potential false positives for escalation to security engineers.
+- Coordinated vulnerability remediation tracking, fix validation, access reviews, security questionnaires, vendor assessments and audit evidence with technical teams; maintained risk registers and Excel/Power BI reports.
 
 ### LTIMINDTREE — Graduate Trainee, Technical Support
-**August 2024 – December 2024**
+**Aug 2024 – Dec 2024**
 
-- Handled approximately **93 client cases daily** with approximately **97% SLA compliance**.
+- Resolved approximately **93 technical support tickets per day** with approximately **97% SLA compliance**.
 - Escalated approximately **20 complex issues monthly**, documented diagnostics and coordinated ServiceNow ticket closure and user updates.
 
 ### Amazon — GO-AI Associate
-**October 2023 – January 2024**
+**Oct 2023 – Jan 2024**
 
 - Reviewed AI-generated content against Trust & Safety, data-handling and confidentiality guidelines, maintaining accuracy and consistency targets.
 
@@ -62,37 +61,36 @@ Cybersecurity and SOC Analyst with nearly **2 years of SOC experience** in 24/7 
 
 ### SentinelOps — Security Monitoring & Log-Health Lab
 
-Python-based security monitoring lab with rule-based alerts, log-integrity checks, AI-assisted summaries and SBOM export.
+Python monitoring, rule-based alerts, log-integrity checks, AI-assisted summaries and SBOM export.
 
 - 12 unit tests passed; zero smoke-test ingestion errors.
-- [Source repository](https://github.com/Gutnukusandhyarani/SentinelOps) · [Project dashboard](https://sentinelops-git-vercel-supabase-sandhya-6e9f.vercel.app/)
+- [Source repository](https://github.com/Gutnukusandhyarani/SentinelOps) · [Project dashboard](https://gutnukusandhyarani.github.io/SentinelOps/)
 
 ### SigmaForge — Detection-as-Code Workbench
 
-Python/YAML workbench for Sigma and YARA validation, with Splunk, Microsoft Sentinel KQL and Elastic query generation.
+Python/YAML Sigma and YARA validation; Splunk, Microsoft Sentinel KQL and Elastic query generation.
 
 - 6 rules validated across 8 regression cases; 11 unit tests passed.
-- [Source repository](https://github.com/Gutnukusandhyarani/SigmaForge) · [Project dashboard](https://sigma-forge-mu.vercel.app/)
+- [Source repository](https://github.com/Gutnukusandhyarani/SigmaForge) · [Project dashboard](https://gutnukusandhyarani.github.io/SigmaForge/)
 
-*Project test results describe repository validation and lab checks; they are not production SOC performance metrics or live detections.*
+*Project test results describe repository validation and lab checks, not production SOC metrics or live detections.*
 
 ## 04 / Core skills
 
 | Area | Skills and technologies |
 |---|---|
-| SOC & incident response | Alert triage, event correlation, true/false-positive analysis, prioritization, response coordination, L2/L3 escalation, runbooks, SOPs, shift handovers, SLA adherence |
-| SIEM, log & identity | Microsoft Sentinel, Splunk, KQL, SPL; QRadar, ArcSight and LogRhythm familiarity; Syslog, Syslog-NG, Nxlog, WEF ingestion checks; AWS/Azure/GCP logs; Active Directory, Entra ID, MFA |
-| Threat & network security | MITRE ATT&CK, IOC enrichment, threat intelligence, UEBA concepts, TCP/IP, DNS, HTTP/HTTPS, firewalls, IDS/IPS, Wireshark, PCAP analysis, basic malware triage |
-| Vulnerability management | CVE, CVSS, EPSS, CWE, OWASP Top 10, risk prioritization, advisory review, Tenable, Nmap and Burp Suite familiarity, remediation tracking, fix validation |
-| GRC & audit | Risk assessments, control testing, security questionnaires, risk exceptions, audit evidence; ISO 27001, SOC 2, NIST CSF, NIST SP 800-53 and CIS Controls familiarity; HIPAA/HITRUST/GDPR/DPDPA awareness |
-| Automation & reporting | Python, YAML, Sigma/YARA validation, PowerShell familiarity, ServiceNow, Excel, Power BI dashboards, technical documentation |
+| SOC & incident response | SIEM monitoring, alert triage, log correlation, IOC analysis, incident prioritisation, escalation, SOPs, shift handovers and SLA tracking |
+| SIEM & security tools | Microsoft Sentinel, Splunk, KQL, SPL, ServiceNow; Wazuh, ELK, QRadar and EDR/XDR fundamentals; network, identity and cloud log analysis exposure |
+| Network & identity | TCP/IP, DNS, HTTP/HTTPS, firewalls, IDS/IPS, Wireshark, Active Directory, Entra ID, MFA and Linux basics |
+| Vulnerability & GRC | CVE, CVSS, CWE, EPSS, OWASP Top 10, Nmap/Burp Suite/Tenable familiarity; remediation tracking, vendor assessments, risk registers, access reviews, audit evidence; ISO 27001, NIST CSF and SOC 2 familiarity |
+| Reporting & projects | Excel, Power BI, technical documentation, Python/Bash fundamentals and Python/YAML security automation projects |
 
 ## 05 / Certifications & training
 
+- **CompTIA Security+** — In progress.
 - **Google Cybersecurity Certificate** — October 2026.
 - **AI-Powered Cybersecurity Certification** — Frontlines Edutech, August 2026.
 - **Cisco Introduction to Cybersecurity** — Certificate ID: `6c03c32f-98de-496d-b2e6-38fe79d70c2d`.
-- **CompTIA Security+** — In progress.
 
 ## 06 / Education & languages
 
