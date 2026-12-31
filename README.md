@@ -1,127 +1,109 @@
 <!--
-  Sandhya Rani Guntuku — GitHub Profile README
-  Experience, skills, certifications and education are taken from the
-  resume uploaded on 04 Dec 2026. Project descriptions are cross-checked
-  against the public SentinelOps and SigmaForge repositories.
-  Public-facing profile: do not add personal contact details, client names,
-  internal telemetry, private keys, credentials or secrets.
+  Sandhya Rani Guntuku — cybersecurity profile.
+  Experience, metrics, skills, training and education are aligned to
+  Guntuku_Sandhyarani_Master_Resume_Updated.pdf (25 Dec 2026).
+  Keep client details, internal telemetry, credentials and private data out.
 -->
 
 <p align="center">
-  <img src="assets/sandhya-soc-hero.svg" alt="Sandhya Rani Guntuku — SOC Analyst, Incident Response and Cloud Security" width="100%" />
+  <img src="assets/sandhya-soc-hero.svg" alt="Sandhya Rani Guntuku — cybersecurity and SOC analyst" width="100%" />
 </p>
 
 <p align="center">
+  <a href="https://sandhya-rani-portfolio.vercel.app/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://sandhya-rani-portfolio.vercel.app/resume.pdf">Résumé PDF</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/Gutnukusandhyarani">GitHub</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/sandhya-rani-g-859b4a22b">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://sandhya-rani-portfolio.vercel.app/">Portfolio</a>
-  &nbsp;·&nbsp;
   <a href="https://sandhya-rani-portfolio.vercel.app/#all-projects">Selected work</a>
+</p>
+
+<p align="center">
+  <a href="https://sandhya-rani-portfolio.vercel.app/">
+    <img src="https://raw.githubusercontent.com/Gutnukusandhyarani/sandhya-rani-portfolio/main/public/portfolio-qr.png" alt="Scan to open Sandhya's portfolio" width="132" />
+  </a>
 </p>
 
 ---
 
-## 01 / Operational brief
+## 01 / Professional profile
 
-SOC Analyst with experience in **SIEM and endpoint investigations, incident triage, log analysis, IOC analysis, threat hunting, and MITRE ATT&CK mapping**. My resume records SOC Analyst experience at **LTM (LTIMINDTREE) from August 2025 to November 2026**, following an earlier Software Engineer – Technical Support role at LTM.
+Cybersecurity and SOC Analyst with nearly **2 years of SOC experience** in 24/7 monitoring, SIEM alert triage, log analysis, threat detection and escalation. Experienced in vulnerability remediation, risk reporting, audit evidence and technical support. Skilled in Microsoft Sentinel, Splunk, KQL, MITRE ATT&CK and ServiceNow.
 
-My security operations work includes investigating suspicious authentication activity, malware and network anomalies; reviewing cloud and security logs; tuning detection rules and dashboards; documenting findings and escalations; and coordinating containment and remediation. The resume also records working knowledge of cloud investigations, SOAR and detection metrics.
-
-**Focus areas:** SOC Operations · Incident Response · Threat Detection · Cloud Security · Detection Engineering
+**Availability:** 1 January 2027 · Open to relocation and remote opportunities · 24/7 rotational shifts.
 
 ## 02 / Professional experience
 
-### LTM (LTIMINDTREE) — SOC Analyst
-**August 2025 – November 2026**
+### LTIMINDTREE — SOC Analyst, Threat Detection & Reporting
+**January 2025 – 31 December 2026** · Last working day: 31 December 2026
 
-- Monitored and investigated security alerts from SIEM and endpoint security platforms.
-- Triaged incidents by reviewing logs, affected assets, severity and suspicious activity.
-- Investigated authentication failures, suspicious logins, malware and network anomalies using cloud and security logs.
-- Analyzed Indicators of Compromise (IOCs) and mapped security events to MITRE ATT&CK techniques.
-- Configured dashboards, detection rules and log sources for security monitoring.
-- Used AI-assisted triage and reviewed alert patterns to improve detection.
-- Documented investigation details, findings, response actions and escalation notes.
-- Supported cloud incident containment and remediation coordination, and mentored associate analysts.
+- Monitored and investigated security alerts in a 24/7 global environment; escalated **500+ high-severity cases** with structured evidence, timelines and containment recommendations.
+- Performed SIEM triage across network, identity and cloud logs using KQL, IOC analysis and MITRE ATT&CK to distinguish genuine threats from false positives within SLAs.
+- Supported incident response, remediation coordination and incident documentation; maintained SOPs, runbooks, ServiceNow tickets and shift handovers.
+- Supported log-source onboarding, timestamp and parser validation, and detection-rule and dashboard improvements with engineering teams.
+- Partnered with infrastructure, application and IT teams on vulnerability remediation tracking, fix validation, access reviews, security questionnaires and audit evidence.
+- Built Excel and Power BI reports to track incident trends, risk posture, remediation progress and overdue items for technical and leadership stakeholders.
 
-### LTM (LTIMINDTREE) — Software Engineer – Technical Support
-**August 2024 – July 2025**
+### LTIMINDTREE — Graduate Trainee, Technical Support
+**August 2024 – December 2024**
 
-- Investigated support cases for a global client and coordinated resolution in a service operations environment.
-- Managed SLA-governed requests, escalated complex issues with investigation context, and maintained case and handover notes.
-- Handled account, access, subscription and order queries, including SAP processing.
+- Handled approximately **93 client cases daily** with approximately **97% SLA compliance**.
+- Escalated approximately **20 complex issues monthly**, documented diagnostics and coordinated ServiceNow ticket closure and user updates.
 
 ### Amazon — GO-AI Associate
 **October 2023 – January 2024**
 
-- Reviewed AI-generated content against Trust & Safety policies.
-- Documented findings and followed confidentiality and data-handling requirements.
+- Reviewed AI-generated content against Trust & Safety, data-handling and confidentiality guidelines, maintaining accuracy and consistency targets.
 
-## 03 / Certifications & education
+## 03 / Security projects
 
-- **Google Cybersecurity Certificate** — Google, October 2026.
-- **AI-Powered Cybersecurity Certification** — Frontlines Edutech, August 2026.
-- **Introduction to Cybersecurity** — Cisco Networking Academy.
-- **B.Tech, Electronics and Communication Engineering** — Gokaraju Ranga Raju Institute of Engineering and Technology, 2023.
+### SentinelOps — Security Monitoring & Log-Health Lab
 
-## 04 / Security projects & detection work
+Python-based security monitoring lab with rule-based alerts, log-integrity checks, AI-assisted summaries and SBOM export.
 
-### SentinelOps — Endpoint Monitoring & SIEM Lab
-
-A defensive monitoring lab that monitors Linux authentication logs and Windows events, creates rule-based detections and SQLite alerts for analyst triage, and includes file-integrity monitoring, read-only posture checks and CycloneDX SBOM export.
-
-- **Technologies:** Python, PowerShell, SQLite, Linux authentication logs, Windows events.
-- **Verification in the supplied resume:** 12 local tests passed.
-- **Scope:** a portfolio lab; local tests and sample records are not production SOC telemetry.
-
-[Source repository](https://github.com/Gutnukusandhyarani/SentinelOps) · [Hosted dashboard](https://sentinelops-git-vercel-supabase-sandhya-6e9f.vercel.app/)
+- 12 unit tests passed; zero smoke-test ingestion errors.
+- [Source repository](https://github.com/Gutnukusandhyarani/SentinelOps) · [Project dashboard](https://sentinelops-git-vercel-supabase-sandhya-6e9f.vercel.app/)
 
 ### SigmaForge — Detection-as-Code Workbench
 
-A Python/YAML workbench for detection-rule validation and MITRE ATT&CK tagging, with query generation for Splunk, Microsoft Sentinel and Elastic.
+Python/YAML workbench for Sigma and YARA validation, with Splunk, Microsoft Sentinel KQL and Elastic query generation.
 
-- **Technologies:** Python, YAML, MITRE ATT&CK, Splunk SPL, Microsoft Sentinel KQL, Elastic.
-- **Verification in the supplied resume:** 6 detection rules validated across 8 regression cases; 11 unit tests passed.
-- **Scope:** validation uses repository rules and regression fixtures. Generated queries require validation in the target SIEM; the results are not live production detections.
+- 6 rules validated across 8 regression cases; 11 unit tests passed.
+- [Source repository](https://github.com/Gutnukusandhyarani/SigmaForge) · [Project dashboard](https://sigma-forge-mu.vercel.app/)
 
-[Source repository](https://github.com/Gutnukusandhyarani/SigmaForge) · [Hosted dashboard](https://sigma-forge-mu.vercel.app/)
+*Project test results describe repository validation and lab checks; they are not production SOC performance metrics or live detections.*
 
-## 05 / SOC arsenal & technical stack
+## 04 / Core skills
 
-*Tools and concepts below are listed in the supplied resume. Lab use, working knowledge and professional SOC experience are not interchangeable; tool listing alone does not imply production administration.*
-
-| Domain | Resume-listed technologies and practices |
+| Area | Skills and technologies |
 |---|---|
-| SIEM & detection | Wazuh, ELK Stack, SIEM dashboards, alert rules, log sources, Splunk labs, Microsoft Sentinel labs, KQL, SPL, Sigma, YAML |
-| Endpoint & identity | Endpoint monitoring, EDR/XDR investigation, Microsoft Defender for Cloud, Entra ID logs, authentication analysis |
-| Cloud security | AWS CloudTrail, GuardDuty, Security Hub, cloud investigations |
-| Threat investigation | Incident triage, incident investigation and escalation, IOC analysis, threat hunting, MITRE ATT&CK, response documentation |
-| Automation & analysis | Python, PowerShell, Bash, JSON, detection-rule validation, regression testing, AI-assisted triage |
-| Security operations | SOAR working knowledge, remediation coordination, detection metrics, monitoring improvements |
+| SOC & incident response | Alert triage, event correlation, true/false-positive analysis, prioritization, response coordination, L2/L3 escalation, runbooks, SOPs, shift handovers, SLA adherence |
+| SIEM, log & identity | Microsoft Sentinel, Splunk, KQL, SPL; QRadar, ArcSight and LogRhythm familiarity; Syslog, Syslog-NG, Nxlog, WEF ingestion checks; AWS/Azure/GCP logs; Active Directory, Entra ID, MFA |
+| Threat & network security | MITRE ATT&CK, IOC enrichment, threat intelligence, UEBA concepts, TCP/IP, DNS, HTTP/HTTPS, firewalls, IDS/IPS, Wireshark, PCAP analysis, basic malware triage |
+| Vulnerability management | CVE, CVSS, EPSS, CWE, OWASP Top 10, risk prioritization, advisory review, Tenable, Nmap and Burp Suite familiarity, remediation tracking, fix validation |
+| GRC & audit | Risk assessments, control testing, security questionnaires, risk exceptions, audit evidence; ISO 27001, SOC 2, NIST CSF, NIST SP 800-53 and CIS Controls familiarity; HIPAA/HITRUST/GDPR/DPDPA awareness |
+| Automation & reporting | Python, YAML, Sigma/YARA validation, PowerShell familiarity, ServiceNow, Excel, Power BI dashboards, technical documentation |
 
-## 06 / GitHub contribution activity
+## 05 / Certifications & training
 
-View the **authentic GitHub contribution calendar** on the [Gutnukusandhyarani profile](https://github.com/Gutnukusandhyarani?tab=overview). The native GitHub profile is the source of truth for contribution activity and visibility settings. No contribution counts, streaks or decorative activity values are reproduced here.
+- **Google Cybersecurity Certificate** — October 2026.
+- **AI-Powered Cybersecurity Certification** — Frontlines Edutech, August 2026.
+- **Cisco Introduction to Cybersecurity** — Certificate ID: `6c03c32f-98de-496d-b2e6-38fe79d70c2d`.
+- **CompTIA Security+** — In progress.
 
-## 07 / GitHub telemetry & statistics
+## 06 / Education & languages
 
-No third-party statistics cards or synthetic metrics are embedded. Explore the [GitHub profile](https://github.com/Gutnukusandhyarani) for repositories, pinned projects and contribution history.
+**B.Tech, Electronics and Communication Engineering** — Gokaraju Ranga Raju Institute of Engineering and Technology, 2023 · 88%.
 
-## 08 / Verified profiles
+Languages: English · Hindi · Telugu.
 
-- [GitHub — Gutnukusandhyarani](https://github.com/Gutnukusandhyarani)
-- [LinkedIn — Sandhya Rani Guntuku](https://www.linkedin.com/in/sandhya-rani-g-859b4a22b)
-- [Portfolio](https://sandhya-rani-portfolio.vercel.app/)
-- [Selected work](https://sandhya-rani-portfolio.vercel.app/#all-projects)
-
-## 09 / Security operating principles
-
-- Keep lab fixtures clearly separated from live telemetry.
-- Validate detection logic and generated SIEM queries against authorized test data.
-- Keep credentials, private keys, internal hostnames, corporate IPs, customer data and employer-confidential telemetry out of public repositories.
-- Document evidence, preserve investigation context and use appropriate escalation paths.
+---
 
 <p align="center">
-  <img src="assets/sandhya-soc-footer.svg" alt="Burgundy security operations telemetry footer — monitor, investigate, validate" width="100%" />
+  <a href="https://sandhya-rani-portfolio.vercel.app/">Open the portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://sandhya-rani-portfolio.vercel.app/resume.pdf">Download résumé PDF</a>
 </p>
